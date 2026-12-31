@@ -6,13 +6,13 @@ Mac, PC Windows, HP, dan tablet Android seperti satu meja: satu mouse dan keyboa
 
 ## Unduh / Download
 
-Ambil dari [rilis terbaru / latest release](https://github.com/iqbalfaza8/deskglide/releases/latest):
+Versi 23.0:
 
 | Perangkat | File | Cara memasang |
 | --- | --- | --- |
-| Mac (macOS 13+) | `Pasang-DeskGlide-….txt` | `bash ~/Downloads/Pasang-DeskGlide-….txt` |
-| Windows 11 | `DeskGlide-Windows-….zip` | Buka zip, jalankan `DeskGlide.exe` |
-| Android 9+ | `DeskGlide-HP-….apk` | Ketuk filenya di HP atau tab |
+| Mac (macOS 13+) | [Pasang-DeskGlide-23.0.txt](https://github.com/iqbalfaza8/deskglide/raw/unduhan/Pasang-DeskGlide-23.0.txt) | `bash ~/Downloads/Pasang-DeskGlide-23.0.txt` |
+| Windows 11 | [DeskGlide-23.0.exe](https://github.com/iqbalfaza8/deskglide/raw/unduhan/DeskGlide-23.0.exe) | Jalankan filenya |
+| Android 9+ | [DeskGlide-HP-23.0.apk](https://github.com/iqbalfaza8/deskglide/raw/unduhan/DeskGlide-HP-23.0.apk) | Ketuk filenya di HP atau tab |
 
 Sesudah itu versi baru dipasang otomatis saat aplikasinya sedang tidak dipakai. Mac dan Windows hanya menerima versi dengan tanda tangan rilis yang benar; Android hanya menerima APK dengan tanda tangan yang sama.
 
